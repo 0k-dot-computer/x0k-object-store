@@ -1,0 +1,17 @@
+{
+  "source": "implementation/object-store/volume.md",
+  "source_hash": "a7a05dd6d19bba32",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "8bb35bb94395df18",
+      "outputs": [
+        {
+          "path": "crates/x0k-object-store/src/volume.rs",
+          "hash": "88e631d16bfdac43"
+        }
+      ]
+    }
+  ]
+}

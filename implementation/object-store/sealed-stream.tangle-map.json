@@ -1,0 +1,17 @@
+{
+  "source": "implementation/object-store/sealed-stream.md",
+  "source_hash": "49e6c84d9913407f",
+  "pipelines": [
+    {
+      "kind": "identity-tangle",
+      "input_hashes": {},
+      "config_hash": "8c8cb6a426410be2",
+      "outputs": [
+        {
+          "path": "crates/x0k-object-store/src/sealed_stream.rs",
+          "hash": "990066cb5c3c903f"
+        }
+      ]
+    }
+  ]
+}

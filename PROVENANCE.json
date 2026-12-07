@@ -1,0 +1,69 @@
+{
+  "schema": "x0k.provenance/v1",
+  "publication_uri": "x0k:publication/x0k-object-store",
+  "corpus_rev": "rqzyzrvvtrtmsknrnyvlmputwlmtltwv",
+  "corpus_commit": "ce70b6c6878dda12f96623bb7e1b52ad0d52f3dd",
+  "path_map": {
+    "decisions/architecture/substrate/object-store-public-surface.md": "corpora/x0k/decisions/architecture/substrate/object-store-public-surface.md",
+    "implementation/object-store/sealed-stream.md": "corpora/x0k/implementation/object-store/sealed-stream.md",
+    "implementation/object-store/volume.md": "corpora/x0k/implementation/object-store/volume.md"
+  },
+  "link_rewrites": [],
+  "crates": [
+    "x0k-object-store"
+  ],
+  "excluded": [
+    "workspace-hack",
+    "x0k-env",
+    "x0k-sync",
+    "x0k-types"
+  ],
+  "excluded_docs": [
+    "x0k:implementation/object-store/capture"
+  ],
+  "literate_docs": [
+    "implementation/object-store/sealed-stream.md",
+    "implementation/object-store/volume.md"
+  ],
+  "overlay": [],
+  "dropped_generated": [
+    "crates/x0k-object-store/src/capture.rs"
+  ],
+  "severed": [
+    "x0k-object-store#x0k-integration",
+    "x0k-object-store#sync"
+  ],
+  "documents": {
+    "x0k:architecture/object-store-public-surface": "decisions/architecture/substrate/object-store-public-surface.md"
+  },
+  "modules": [],
+  "modules_dir": null,
+  "module_version": null,
+  "module_version_source": null,
+  "proofs": {},
+  "proofs_run": true,
+  "prebuilt": {
+    "version": "0.1.0",
+    "tag": "v0.1.0",
+    "targets": [
+      "x86_64-unknown-linux-musl",
+      "aarch64-unknown-linux-musl",
+      "x86_64-apple-darwin",
+      "aarch64-apple-darwin",
+      "x86_64-pc-windows-msvc"
+    ],
+    "commands": {
+      "x0k-objects": "x0k-objects"
+    },
+    "npm_package": null,
+    "installer": "install.sh"
+  },
+  "license_applied": "MIT",
+  "license_source": "publication-doc",
+  "relicensed_from": {
+    "note": "What each crate's manifest declared in the private source tree this projection was taken from. Historical record of the relicense act, not this repository's terms: those are `license_applied` above and the LICENSE-* files beside this record.",
+    "declared": {
+      "x0k-object-store": "MIT"
+    }
+  }
+}

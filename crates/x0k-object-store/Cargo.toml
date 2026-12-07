@@ -1,0 +1,48 @@
+[package]
+name = "x0k-object-store"
+version = "0.1.0"
+edition = { workspace = true }
+license = "MIT"
+description = "Content-addressed object store with local and S3-compatible backends"
+repository = "https://github.com/0k-dot-computer/x0k-object-store"
+readme = "../../README.md"
+keywords = ["content-addressed", "object-store", "blake3", "backup", "storage"]
+
+[dependencies]
+anyhow = {workspace = true}
+async-trait = {workspace = true}
+clap = { workspace = true, optional = true }
+blake3 = "1.5"
+dirs = {workspace = true}
+# Path-glob matching for the curated-set backup selector (`selection.rs`).
+globset = "0.4"
+# `futures::future::BoxFuture` for the PeerFetcher callback shape (see
+# blob-sync-multiplexing-P1: peer-fetch fallthrough in ObjectStore::get).
+futures = {workspace = true}
+rust-s3 = { version = "0.35", default-features = false, features = ["tokio-rustls-tls"], optional = true }
+serde = {workspace = true}
+serde_json = {workspace = true}
+thiserror = {workspace = true}
+tokio = {workspace = true, features = ["fs", "macros", "process", "rt", "time"]}
+toml = "0.8"
+tracing = {workspace = true}
+tempfile = "3"
+uuid = {workspace = true}
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1.1", features = ["fs"] }
+
+[dev-dependencies]
+tokio = {workspace = true}
+
+[features]
+default = ["s3", "cli"]
+s3 = ["dep:rust-s3"]
+cli = ["dep:clap"]
+x0k-integration = [] # severed in this publication: its dependency is not published; enabling it does not build
+sync = [] # severed in this publication: its dependency is not published; enabling it does not build
+
+[[bin]]
+name = "x0k-objects"
+path = "src/bin/x0k-objects.rs"
+required-features = ["cli"]
